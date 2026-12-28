@@ -1,76 +1,474 @@
+
 <!doctype html>
 <html lang="ru">
 <head>
 <meta name="google-site-verification" content="fijdEA71KnsbHzZMPRsCyeFa2Dr2gqyYak-cOSqwOJc" />
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#111111">
+<meta name="description" content="Хроли — наш посёлок. Сайт о местах, людях и событиях.">
 <title>ХРОЛИ — НАШ ПОСЁЛОК</title>
+
 <style>
-:root{--bg:#0b0b0d;--panel:#151518;--panel2:#1d1d22;--red:#e32636;--red2:#ff4352;--text:#f5f5f6;--muted:#aaaab2;--line:#303037}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#0b0b0deF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.04em}.brand span{color:var(--red2)}
-nav{display:flex;gap:20px;align-items:center}nav a{font-size:14px;color:var(--muted)}nav a:hover{color:white}
-.menu{display:none;background:var(--panel2);color:white;border:1px solid var(--line);border-radius:10px;padding:9px 12px}
-.hero{padding:82px 0 64px;background:radial-gradient(ellipse at 85% 20%,#60131d 0,transparent 38%),linear-gradient(135deg,#171216,#0b0b0d 60%)}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#ff9aa2;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--red2);box-shadow:0 0 14px var(--red)}
-h1{font-size:clamp(42px,8vw,82px);line-height:.98;letter-spacing:-.055em;margin:20px 0}h1 span{color:var(--red2)}.lead{max-width:620px;color:#c5c2c7;font-size:18px}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;font-weight:800;border:1px solid var(--line);background:var(--panel2)}.btn.primary{background:var(--red);border-color:var(--red)}.btn:hover{transform:translateY(-1px)}
-section{padding:64px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.kicker{color:var(--red2);font-size:12px;font-weight:900;letter-spacing:.14em;text-transform:uppercase}h2{font-size:clamp(28px,5vw,42px);line-height:1.1;margin:7px 0 0;letter-spacing:-.03em}.muted{color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:22px;min-height:175px}.icon{width:42px;height:42px;display:grid;place-items:center;background:#3a141a;color:#ff7b85;border-radius:12px;font-size:21px;margin-bottom:16px}.card h3{margin:0 0 7px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}
-.notice{border:1px solid #5a2229;background:linear-gradient(120deg,#241216,#151518);border-radius:18px;padding:22px;display:flex;gap:16px;align-items:flex-start}.notice strong{display:block;margin-bottom:4px}.notice p{margin:0;color:#c6bfc2;font-size:14px}
-.gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:14px}.photo{min-height:190px;border-radius:16px;border:1px dashed #5b3439;background:linear-gradient(145deg,#271317,#17171b);display:flex;flex-direction:column;justify-content:end;padding:18px;color:#f4dadd}.photo b{font-size:17px}.photo span{font-size:12px;color:#c7aeb2}
-.news{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.news article{border-left:3px solid var(--red);background:var(--panel);padding:18px;border-radius:0 14px 14px 0}.news small{color:#ff8992;font-weight:800;letter-spacing:.08em}.news h3{margin:7px 0}.news p{margin:0;color:var(--muted);font-size:14px}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media(max-width:720px){nav{display:none;position:absolute;top:68px;left:0;right:0;background:#111114;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.hero{padding:60px 0 50px}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.photo:first-child{grid-column:span 2}.news{grid-template-columns:1fr}.section-head{display:block}section{padding:48px 0}}
+:root{
+--bg:#0b0b0d;
+--panel:#151518;
+--panel2:#1d1d22;
+--red:#e32636;
+--red2:#ff4352;
+--text:#f5f5f6;
+--muted:#aaaab2;
+--line:#303037
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif
+}
+
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,92%);margin:auto}
+
+header{
+position:sticky;
+top:0;
+z-index:10;
+background:#0b0b0deF;
+backdrop-filter:blur(14px);
+border-bottom:1px solid var(--line)
+}
+
+.nav{
+min-height:68px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:16px
+}
+
+.brand{font-weight:900;letter-spacing:.04em}
+.brand span{color:var(--red2)}
+
+nav{display:flex;gap:20px;align-items:center}
+nav a{font-size:14px;color:var(--muted)}
+nav a:hover{color:white}
+
+.menu{
+display:none;
+background:var(--panel2);
+color:white;
+border:1px solid var(--line);
+border-radius:10px;
+padding:9px 12px
+}
+
+.hero{
+padding:82px 0 64px;
+background:
+radial-gradient(ellipse at 85% 20%,#60131d 0,transparent 38%),
+linear-gradient(135deg,#171216,#0b0b0d 60%)
+}
+
+.eyebrow{
+display:inline-flex;
+align-items:center;
+gap:8px;
+color:#ff9aa2;
+font-size:12px;
+font-weight:800;
+letter-spacing:.16em;
+text-transform:uppercase
+}
+
+.dot{
+width:7px;
+height:7px;
+border-radius:50%;
+background:var(--red2);
+box-shadow:0 0 14px var(--red)
+}
+
+h1{
+font-size:clamp(42px,8vw,82px);
+line-height:.98;
+letter-spacing:-.055em;
+margin:20px 0
+}
+
+h1 span{color:var(--red2)}
+
+.lead{
+max-width:620px;
+color:#c5c2c7;
+font-size:18px
+}
+
+.actions{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+margin-top:28px
+}
+
+.btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+padding:12px 18px;
+border-radius:12px;
+font-weight:800;
+border:1px solid var(--line);
+background:var(--panel2)
+}
+
+.btn.primary{
+background:var(--red);
+border-color:var(--red)
+}
+
+.btn:hover{transform:translateY(-1px)}
+
+section{padding:64px 0}
+
+.section-head{
+display:flex;
+justify-content:space-between;
+align-items:end;
+gap:20px;
+margin-bottom:24px
+}
+
+.kicker{
+color:var(--red2);
+font-size:12px;
+font-weight:900;
+letter-spacing:.14em;
+text-transform:uppercase
+}
+
+h2{
+font-size:clamp(28px,5vw,42px);
+line-height:1.1;
+margin:7px 0 0;
+letter-spacing:-.03em
+}
+
+.muted{color:var(--muted)}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:16px
+}
+
+.card{
+background:linear-gradient(145deg,var(--panel2),var(--panel));
+border:1px solid var(--line);
+border-radius:18px;
+padding:22px;
+min-height:175px
+}
+
+.icon{
+width:42px;
+height:42px;
+display:grid;
+place-items:center;
+background:#3a141a;
+color:#ff7b85;
+border-radius:12px;
+font-size:21px;
+margin-bottom:16px
+}
+
+.card h3{margin:0 0 7px;font-size:19px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+
+.notice{
+border:1px solid #5a2229;
+background:linear-gradient(120deg,#241216,#151518);
+border-radius:18px;
+padding:22px;
+display:flex;
+gap:16px;
+align-items:flex-start
+}
+
+.notice strong{display:block;margin-bottom:4px}
+.notice p{margin:0;color:#c6bfc2;font-size:14px}
+
+.gallery{
+display:grid;
+grid-template-columns:1.2fr 1fr 1fr;
+gap:14px
+}
+
+.photo{
+min-height:190px;
+border-radius:16px;
+border:1px dashed #5b3439;
+background:linear-gradient(145deg,#271317,#17171b);
+display:flex;
+flex-direction:column;
+justify-content:end;
+padding:18px;
+color:#f4dadd
+}
+
+.photo b{font-size:17px}
+.photo span{font-size:12px;color:#c7aeb2}
+
+.news{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:14px
+}
+
+.news article{
+border-left:3px solid var(--red);
+background:var(--panel);
+padding:18px;
+border-radius:0 14px 14px 0
+}
+
+.news small{
+color:#ff8992;
+font-weight:800;
+letter-spacing:.08em
+}
+
+.news h3{margin:7px 0}
+.news p{margin:0;color:var(--muted);font-size:14px}
+
+footer{
+border-top:1px solid var(--line);
+padding:28px 0;
+color:var(--muted);
+font-size:13px
+}
+
+.foot{
+display:flex;
+justify-content:space-between;
+gap:12px;
+flex-wrap:wrap
+}
+
+@media(max-width:720px){
+nav{
+display:none;
+position:absolute;
+top:68px;
+left:0;
+right:0;
+background:#111114;
+padding:18px 4%;
+border-bottom:1px solid var(--line);
+flex-direction:column;
+align-items:flex-start
+}
+
+nav.open{display:flex}
+.menu{display:block}
+.hero{padding:60px 0 50px}
+.grid{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr}
+.photo:first-child{grid-column:span 2}
+.news{grid-template-columns:1fr}
+.section-head{display:block}
+section{padding:48px 0}
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav">
-  <a class="brand" href="#home">ХРОЛИ<span>.</span></a>
-  <button class="menu" id="menu" aria-label="Открыть меню">☰ Меню</button>
-  <nav id="nav"><a href="#about">О посёлке</a><a href="#places">Места</a><a href="#gallery">Галерея</a><a href="#news">Новости</a></nav>
-</div></header>
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home">ХРОЛИ<span>.</span></a>
+
+<button class="menu" id="menu" aria-label="Открыть меню">
+☰ Меню
+</button>
+
+<nav id="nav">
+<a href="#about">О посёлке</a>
+<a href="#places">Места</a>
+<a href="#gallery">Галерея</a>
+<a href="#news">Новости</a>
+</nav>
+</div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap">
-  <div class="eyebrow"><i class="dot"></i> МЕСТО, КОТОРОЕ МЫ НАЗЫВАЕМ ДОМОМ</div>
-  <h1>ХРОЛИ —<br><span>НАШ ПОСЁЛОК</span></h1>
-  <p class="lead">Сайт о Хролях, людях, местах и событиях. Здесь постепенно соберём фотографии, воспоминания и полезную информацию о нашем посёлке.</p>
-  <div class="actions"><a class="btn primary" href="#about">Исследовать сайт ↓</a><a class="btn" href="#gallery">Смотреть галерею</a></div>
-</div></section>
-<section id="about"><div class="wrap">
-  <div class="section-head"><div><div class="kicker">Знакомство</div><h2>О Хролях</h2></div><div class="muted">Наша общая история</div></div>
-  <div class="notice"><div class="icon">⌂</div><div><strong>Этот сайт создаётся жителями и для жителей</strong><p>Добавим сюда проверенные сведения о посёлке, его истории и повседневной жизни. Если у тебя есть интересные факты или старые фотографии — их можно будет добавить после проверки.</p></div></div>
-</div></section>
-<section id="places"><div class="wrap">
-  <div class="section-head"><div><div class="kicker">Что посмотреть</div><h2>Места и жизнь</h2></div></div>
-  <div class="grid">
-    <article class="card"><div class="icon">📍</div><h3>Интересные места</h3><p>Добавим знакомые улицы, важные места и точки встреч.</p></article>
-    <article class="card"><div class="icon">🧭</div><h3>Полезная информация</h3><p>Соберём проверенные адреса, контакты служб и полезные ссылки.</p></article>
-    <article class="card"><div class="icon">🤝</div><h3>Наше сообщество</h3><p>Расскажем о местных инициативах, событиях и добрых делах.</p></article>
-  </div>
-</div></section>
-<section id="gallery"><div class="wrap">
-  <div class="section-head"><div><div class="kicker">Фотографии</div><h2>Галерея Хролей</h2></div><div class="muted">Места для твоих фото</div></div>
-  <div class="gallery">
-    <div class="photo"><b>Улицы Хролей</b><span>Здесь будет фотография</span></div>
-    <div class="photo"><b>Знакомые места</b><span>Здесь будет фотография</span></div>
-    <div class="photo"><b>Наши события</b><span>Здесь будет фотография</span></div>
-  </div>
-</div></section>
-<section id="news"><div class="wrap">
-  <div class="section-head"><div><div class="kicker">Обновления</div><h2>Новости и заметки</h2></div></div>
-  <div class="news">
-    <article><small>РАЗДЕЛ В РАЗРАБОТКЕ</small><h3>Здесь появятся новости</h3><p>Публикуй только проверенную информацию и указывай дату и источник.</p></article>
-    <article><small>ИДЕИ ДЛЯ САЙТА</small><h3>Предложи тему</h3><p>Истории жителей, старые фотографии, местные события и интересные факты.</p></article>
-  </div>
-</div></section>
+
+<section class="hero" id="home">
+<div class="wrap">
+<div class="eyebrow">
+<i class="dot"></i>
+МЕСТО, КОТОРОЕ МЫ НАЗЫВАЕМ ДОМОМ
+</div>
+
+<h1>ХРОЛИ —<br><span>НАШ ПОСЁЛОК</span></h1>
+
+<p class="lead">
+Сайт о Хролях, людях, местах и событиях.
+Здесь постепенно соберём фотографии,
+воспоминания и полезную информацию о нашем посёлке.
+</p>
+
+<div class="actions">
+<a class="btn primary" href="#about">Исследовать сайт ↓</a>
+<a class="btn" href="#gallery">Смотреть галерею</a>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">Знакомство</div>
+<h2>О Хролях</h2>
+</div>
+<div class="muted">Наша общая история</div>
+</div>
+
+<div class="notice">
+<div class="icon">⌂</div>
+<div>
+<strong>Этот сайт создаётся жителями и для жителей</strong>
+<p>
+Добавим сюда проверенные сведения о посёлке,
+его истории и повседневной жизни.
+Если у тебя есть интересные факты или старые фотографии —
+их можно будет добавить после проверки.
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="places">
+<div class="wrap">
+<div class="section-head">
+<div>
+<div class="kicker">Что посмотреть</div>
+<h2>Места и жизнь</h2>
+</div>
+</div>
+
+<div class="grid">
+
+<article class="card">
+<div class="icon">📍</div>
+<h3>Интересные места</h3>
+<p>Добавим знакомые улицы, важные места и точки встреч.</p>
+</article>
+
+<article class="card">
+<div class="icon">🧭</div>
+<h3>Полезная информация</h3>
+<p>Соберём проверенные адреса, контакты служб и полезные ссылки.</p>
+</article>
+
+<article class="card">
+<div class="icon">🤝</div>
+<h3>Наше сообщество</h3>
+<p>Расскажем о местных инициативах, событиях и добрых делах.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="wrap">
+
+<div class="section-head">
+<div>
+<div class="kicker">Фотографии</div>
+<h2>Галерея Хролей</h2>
+</div>
+<div class="muted">Места для твоих фото</div>
+</div>
+
+<div class="gallery">
+<div class="photo">
+<b>Улицы Хролей</b>
+<span>Здесь будет фотография</span>
+</div>
+
+<div class="photo">
+<b>Знакомые места</b>
+<span>Здесь будет фотография</span>
+</div>
+
+<div class="photo">
+<b>Наши события</b>
+<span>Здесь будет фотография</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="news">
+<div class="wrap">
+
+<div class="section-head">
+<div>
+<div class="kicker">Обновления</div>
+<h2>Новости и заметки</h2>
+</div>
+</div>
+
+<div class="news">
+
+<article>
+<small>РАЗДЕЛ В РАЗРАБОТКЕ</small>
+<h3>Здесь появятся новости</h3>
+<p>Публикуй только проверенную информацию и указывай дату и источник.</p>
+</article>
+
+<article>
+<small>ИДЕИ ДЛЯ САЙТА</small>
+<h3>Предложи тему</h3>
+<p>Истории жителей, старые фотографии, местные события и интересные факты.</p>
+</article>
+
+</div>
+</div>
+</section>
+
 </main>
-<footer><div class="wrap foot"><span>© 2026 ХРОЛИ — НАШ ПОСЁЛОК</span><span>Независимый учебный проект • Сделано с интересом к IT</span></div></footer>
+
+<footer>
+<div class="wrap foot">
+<span>© 2026 ХРОЛИ — НАШ ПОСЁЛОК</span>
+<span>Независимый учебный проект • Сделано с интересом к IT</span>
+</div>
+</footer>
+
 <script>
-const btn=document.getElementById('menu'),nav=document.getElementById('nav');
-btn.addEventListener('click',()=>nav.classList.toggle('open'));
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const btn=document.getElementById('menu');
+const nav=document.getElementById('nav');
+
+btn.addEventListener('click',()=>{
+nav.classList.toggle('open');
+});
+
+nav.querySelectorAll('a').forEach(a=>{
+a.addEventListener('click',()=>{
+nav.classList.remove('open');
+});
+});
 </script>
-</body></html>
+
+</body>
+</html>
